@@ -1,0 +1,16 @@
+CHASR VOICEOVER, record in a car or closet, phone 20cm from mouth, plain and calm.
+Start talking right after a 3-2-1 count so the first word lands at about 0.1s. Lines and when they should start:
+
+  0.1s  You're under a sink. The phone rings.
+  2.6s  Missed. And that customer's already
+  4.4s  calling the next plumber.
+  6.5s  Unless Chasr picks up.
+  8.3s  Our AI receptionist answers every missed call.
+ 11.7s  It gets the job, the address,
+ 13.7s  and how urgent it is.
+ 16.0s  About thirty seconds later,
+ 18.0s  the whole job's texted to you.
+ 21.0s  Try it free for twenty-one days.
+ 23.4s  Then two forty-nine a month.
+ 25.9s  Call our demo line
+ 27.5s  and hear it yourself.

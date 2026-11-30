@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 40" width="344" height="80" role="img" aria-label="chasr">
+  <defs>
+    <linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="72" y2="0" spreadMethod="repeat">
+      <stop offset="0" stop-color="#C4B5FD"/>
+      <stop offset=".5" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#C4B5FD"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="72 0" dur="2.4s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .c{fill:none;stroke:url(#flow);stroke-width:5.4;stroke-linecap:round;stroke-linejoin:round;animation:nudge 1.2s cubic-bezier(.22,1,.36,1) infinite}
+    .c2{animation-delay:.15s}.c3{animation-delay:.3s}
+    @keyframes nudge{0%,60%,100%{transform:translateX(0);opacity:.85}25%{transform:translateX(2.5px);opacity:1}}
+    .w{font:700 30px "Space Grotesk","Inter",system-ui,sans-serif;letter-spacing:-1.4px;fill:#fff}
+    @media (prefers-reduced-motion:reduce){.c{animation:none}}
+  </style>
+  <path class="c c1" d="M5 8l12 12-12 12"/>
+  <path class="c c2" d="M20 8l12 12-12 12"/>
+  <path class="c c3" d="M35 8l12 12-12 12"/>
+  <text class="w" x="60" y="30">chasr</text>
+</svg>
