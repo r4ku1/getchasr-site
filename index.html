@@ -646,7 +646,7 @@ h2{background:linear-gradient(180deg,#fff 30%,rgba(255,255,255,.72));-webkit-bac
 
 <div class="mbar" id="mbar">
   <a class="btn btn-primary js-demo" data-track="demo_call" href="#">Call demo</a>
-  <a class="btn btn-ghost js-sms" data-track="text_us" href="#"><svg aria-hidden="true"><use href="#msg"/></svg>Text us</a>
+  <a class="btn btn-ghost js-sms" data-track="text_us" href="#"><svg aria-hidden="true"><use href="#msg"/></svg>Text now</a>
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -737,11 +737,9 @@ const TESTIMONIALS   = [];
   const toast = msg => { const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove('on'), 4200); };
   const copy = txt => { try { navigator.clipboard.writeText(txt); return true; } catch (e) { const ta = document.createElement('textarea'); ta.value = txt; document.body.append(ta); ta.select(); const ok = document.execCommand('copy'); ta.remove(); return ok; } };
   if (!desktop) {
-    $$('.cta-row .js-sms, .after .js-sms').forEach(a => { if (TEXT_DISPLAY) { a.classList.add('two'); a.innerHTML = '<span>Text us</span><small>' + TEXT_DISPLAY + '</small>'; } });
     $$('.cta-row .js-demo').forEach(a => { if (DEMO_DISPLAY) { a.classList.add('two'); a.innerHTML = '<span>Call the demo line</span><small>' + DEMO_DISPLAY + '</small>'; } });
   }
   if (desktop) {
-    if (TEXT_DISPLAY) $$('.js-sms').forEach(a => { const ic = a.querySelector('svg'); a.textContent = ' Text ' + TEXT_DISPLAY; if (ic) a.prepend(ic); });
     document.addEventListener('click', e => {
       const a = e.target.closest('a[href^="sms:"],a[href^="tel:"],a[href^="mailto:"]'); if (!a) return;
       const h = a.getAttribute('href');
