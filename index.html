@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <script>document.documentElement.classList.add("js")</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Chasr — Never miss a job call | GTA plumbers &amp; HVAC</title>
-<meta name="description" content="When you miss a call, Chasr's AI receptionist answers, gets the job details and texts them to you, so the customer doesn't call the next plumber.">
+<title>Chasr — Never miss a job call | AI receptionist for GTA trades &amp; service businesses</title>
+<meta name="description" content="When you miss a call, Chasr's AI receptionist answers, gets the job details and texts them to you, so the customer doesn't call the next company.">
 <link rel="canonical" href="https://getchasr.ca/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://getchasr.ca/">
@@ -13,10 +13,10 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:title" content="Chasr — Never miss a job call">
-<meta property="og:description" content="When you miss a call, our AI receptionist answers, gets the job details and texts them to you in about 30 seconds. Free 21-day pilot for GTA plumbers & HVAC.">
+<meta property="og:description" content="When you miss a call, our AI receptionist answers, gets the job details and texts them to you in about 30 seconds. Free 21-day trial for GTA trades and service businesses.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#05050F">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Chasr","url":"https://getchasr.ca/","description":"Missed-call AI receptionist for GTA plumbing and HVAC contractors. Answers missed calls and texts the job to the owner.","telephone":"+16475284744","email":"hello@getchasr.ca","areaServed":"Greater Toronto Area","address":{"@type":"PostalAddress","addressLocality":"Toronto","addressRegion":"ON","addressCountry":"CA"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Chasr","url":"https://getchasr.ca/","description":"Missed-call AI receptionist for trades and service businesses. Answers missed calls and texts the job to the owner.","telephone":"+16475284744","email":"hello@getchasr.ca","areaServed":"Greater Toronto Area","address":{"@type":"PostalAddress","addressLocality":"Toronto","addressRegion":"ON","addressCountry":"CA"}}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%2305050F'/%3E%3Cg fill='none' stroke-width='10' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 30l16 20-16 20' stroke='%23C4B5FD' stroke-opacity='.45'/%3E%3Cpath d='M40 30l16 20-16 20' stroke='%23A78BFA' stroke-opacity='.75'/%3E%3Cpath d='M58 30l16 20-16 20' stroke='%238B5CF6'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -102,35 +102,68 @@ p{color:var(--body)}
 @keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 @media (max-width:767px){.scrollcue{display:none}.hero{min-height:auto}}
 .phone-col{display:flex;flex-direction:column;align-items:center;gap:14px}
-.phone{position:relative;width:300px;height:540px;border-radius:46px;background:#0B0920;border:1px solid rgba(255,255,255,.09);box-shadow:0 40px 90px -30px rgba(91,63,224,.55),inset 0 0 0 6px #07061a;padding:20px 16px;overflow:hidden}
-.phone::before{content:"";position:absolute;inset:-40%;z-index:-1;background:radial-gradient(closest-side,rgba(139,92,246,.35),transparent)}
-.sbar{display:flex;justify-content:space-between;align-items:center;font:600 13px/1 var(--sans);color:#fff;padding:2px 8px 0}
+.phone{position:relative;width:316px;height:580px;border-radius:48px;background:#0B0920;border:1px solid rgba(255,255,255,.09);box-shadow:0 40px 90px -30px rgba(91,63,224,.55),inset 0 0 0 6px #07061a;overflow:hidden;isolation:isolate}
+.phone::before{content:"";position:absolute;inset:-40%;z-index:-1;background:radial-gradient(closest-side,rgba(139,92,246,.28),transparent)}
+.ph-top{position:absolute;left:0;right:0;top:0;padding:22px 20px 0;z-index:3}
+.sbar{display:flex;justify-content:space-between;align-items:center;font:600 13px/1 var(--sans);color:#fff;padding:0 6px}
 .sbar .dots{display:flex;gap:3px}.sbar .dots b{width:5px;height:5px;border-radius:50%;background:#fff;display:block}
-.timer{position:absolute;top:44px;right:18px;font:600 12px/1 ui-monospace,"SF Mono",Menlo,monospace;color:var(--lavender);background:rgba(139,92,246,.16);border:1px solid var(--line);border-radius:999px;padding:6px 10px}
-.screen{position:absolute;inset:80px 14px 18px;display:flex;flex-direction:column;gap:12px}
-.callcard{display:flex;align-items:center;gap:12px;padding:14px;border-radius:18px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);transition:all .5s var(--ease)}
-.av{position:relative;width:40px;height:40px;border-radius:50%;background:#1B1640;display:grid;place-items:center;flex:none}
-.av svg{width:18px;height:18px}
-.av .ring{position:absolute;inset:-4px;border-radius:50%;border:2px solid #34D399;opacity:0}
-.phone.ringing .av .ring{animation:ring 1.2s infinite}
-@keyframes ring{0%{opacity:.9;transform:scale(.9)}100%{opacity:0;transform:scale(1.35)}}
-.cc-name{font:600 14px/1.3 var(--sans);color:#fff}
-.cc-state{font-size:12px;color:#34D399;transition:color .3s}
-.phone.missed .cc-state{color:#F87171}
-.typing{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--label);opacity:0;transform:translateY(6px);transition:all .4s var(--ease);padding-left:4px}
-.typing .td{display:flex;gap:3px}.typing .td b{width:5px;height:5px;border-radius:50%;background:var(--lavender);display:block;animation:td 1s infinite}
-.typing .td b:nth-child(2){animation-delay:.15s}.typing .td b:nth-child(3){animation-delay:.3s}
-@keyframes td{0%,60%,100%{opacity:.25;transform:translateY(0)}30%{opacity:1;transform:translateY(-3px)}}
-.phone.answering .typing{opacity:1;transform:none}
-.bubble{align-self:flex-end;width:88%;padding:14px 15px;border-radius:18px 18px 6px 18px;background:linear-gradient(160deg,#8B5CF6,#6D28D9);color:#fff;font-size:13px;line-height:1.5;box-shadow:0 14px 34px -10px rgba(139,92,246,.7);opacity:0;transform:translateY(40px) scale(.92);transform-origin:bottom right}
-.phone.texted .bubble{animation:spring .7s cubic-bezier(.34,1.45,.64,1) forwards}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:18px}
+.steps i{height:4px;border-radius:4px;background:rgba(255,255,255,.12);overflow:hidden;position:relative}
+.steps i::after{content:"";position:absolute;inset:0;background:var(--violet);transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ease)}
+.steps i.on::after{transform:none}
+.stepchip{display:flex;align-items:center;gap:10px;margin-top:14px;font:600 15px/1.2 var(--sans);color:#fff;min-height:28px}
+.stepchip b{flex:none;width:26px;height:26px;border-radius:50%;background:var(--violet-strong);display:grid;place-items:center;font-size:13px}
+.stepchip span{transition:opacity .25s}
+.stage{position:absolute;inset:132px 16px 18px;z-index:2}
+.layer{position:absolute;inset:0;display:flex;flex-direction:column;opacity:0;transform:translateY(14px);transition:opacity .45s var(--ease),transform .45s var(--ease);pointer-events:none}
+.layer.on{opacity:1;transform:none}
+/* step 1: missed */
+.lk-time{font:700 64px/1 var(--sans);letter-spacing:-.03em;color:#fff;text-align:center;margin-top:18px}
+.lk-date{font-size:13px;color:var(--label);text-align:center;margin-top:6px}
+.notif{margin-top:30px;display:flex;gap:12px;align-items:center;padding:14px;border-radius:18px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(8px)}
+.notif .ic{flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:rgba(248,113,113,.16)}
+.notif .ic svg{width:18px;height:18px}
+.notif strong{display:block;font-size:15px;color:#F87171}
+.notif small{display:block;font-size:13px;color:var(--label);margin-top:2px}
+.layer.on .notif.shake{animation:nshake .5s .35s both}
+@keyframes nshake{0%{transform:translateY(-24px);opacity:0}40%{transform:none;opacity:1}55%{transform:translateX(-6px)}70%{transform:translateX(6px)}85%{transform:translateX(-3px)}100%{transform:none}}
+.onjob{margin-top:auto;margin-bottom:8px;text-align:center;font-size:14px;color:var(--label)}
+.onjob em{font-style:normal;color:#fff}
+/* step 2: AI answers */
+.oncall{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:14px;background:rgba(139,92,246,.12);border:1px solid rgba(196,181,253,.22)}
+.oncall .dot{flex:none;width:8px;height:8px;border-radius:50%;background:#34D399;box-shadow:0 0 0 0 rgba(52,211,153,.6);animation:live 1.4s infinite}
+@keyframes live{70%{box-shadow:0 0 0 8px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+.oncall .lbl{font:600 13px/1.2 var(--sans);color:#fff;flex:1}
+.vbars{display:flex;gap:3px;align-items:center;height:18px}
+.vbars b{width:3px;height:100%;border-radius:2px;background:var(--lavender);transform:scaleY(.3);animation:vb .9s ease-in-out infinite}
+.vbars b:nth-child(2){animation-delay:.12s}.vbars b:nth-child(3){animation-delay:.24s}.vbars b:nth-child(4){animation-delay:.36s}.vbars b:nth-child(5){animation-delay:.48s}
+@keyframes vb{0%,100%{transform:scaleY(.3)}50%{transform:scaleY(1)}}
+.chat{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.msg{max-width:86%;padding:11px 14px;border-radius:18px;font-size:15px;line-height:1.35;opacity:0;transform:translateY(10px) scale(.97);transition:opacity .35s var(--ease),transform .35s var(--ease)}
+.msg.on{opacity:1;transform:none}
+.msg .wh{display:block;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;opacity:.7;margin-bottom:3px}
+.msg.ai{align-self:flex-start;background:linear-gradient(160deg,#8B5CF6,#6D28D9);color:#fff;border-bottom-left-radius:6px}
+.msg.cl{align-self:flex-end;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1);color:#fff;border-bottom-right-radius:6px}
+/* step 3: texted */
+.stack{position:relative;margin-top:6px;height:206px}
+.ghost{position:absolute;left:10px;right:10px;height:60px;border-radius:16px;background:rgba(139,92,246,.18);border:1px solid rgba(196,181,253,.16);opacity:0;transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.ghost.g1{top:0;transform:translateY(20px) scale(.9)}.ghost.g2{top:12px;left:4px;right:4px;transform:translateY(20px) scale(.95)}
+.stack.more .ghost{opacity:1}.stack.more .ghost.g1{transform:scale(.9)}.stack.more .ghost.g2{transform:scale(.95)}
+.jobtext{position:absolute;left:0;right:0;top:26px;padding:14px 15px;border-radius:18px;background:linear-gradient(160deg,#8B5CF6,#6D28D9);color:#fff;font-size:14px;line-height:1.45;box-shadow:0 18px 40px -12px rgba(139,92,246,.75);transform:translateY(40px) scale(.92);opacity:0}
+.layer.on .jobtext{animation:spring .7s cubic-bezier(.34,1.45,.64,1) .1s forwards}
 @keyframes spring{to{opacity:1;transform:none}}
-.bubble strong{display:block;font-size:14px;margin-bottom:2px}
-.bubble .cb{display:block;width:fit-content;margin-top:10px;padding:6px 10px;border-radius:8px;background:rgba(255,255,255,.18);font-weight:600;font-size:12px}
-.from{align-self:flex-end;font-size:11px;color:var(--label);opacity:0;transition:opacity .4s}
-.phone.texted .from{opacity:1;transition-delay:.4s}
-.screen.fade{opacity:0;transition:opacity .5s}
-.phone-label{font-size:14px;color:var(--label)}
+.jobtext .hd{display:flex;justify-content:space-between;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;opacity:.8;margin-bottom:6px}
+.jobtext strong{display:block;font-size:16px;margin-bottom:2px}
+.jobtext .cb{display:inline-block;margin-top:10px;padding:6px 10px;border-radius:8px;background:rgba(255,255,255,.2);font-weight:600;font-size:12px}
+.ph-after{margin-top:auto;display:flex;flex-direction:column;gap:6px;align-items:center;text-align:center;opacity:0;transform:translateY(8px);transition:opacity .45s var(--ease),transform .45s var(--ease)}
+.ph-after.on{opacity:1;transform:none}
+.ph-after .t30{font-size:13px;color:var(--label)}
+.ph-after .ph-amt{font:800 44px/1 var(--sans);letter-spacing:-.03em;color:#fff;text-shadow:0 0 30px rgba(139,92,246,.6)}
+.ph-after .saved{font:700 19px/1.15 var(--sans);letter-spacing:-.01em;color:var(--lavender)}
+.ph-after .est{font-size:11px;color:var(--label);opacity:.8}
+.hlisten{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:rgba(139,92,246,.12);color:#fff;font:600 14px/1 var(--sans);cursor:pointer}
+.hlisten[hidden]{display:none!important}
+.phone-label{font-size:13px;color:var(--label)}
 
 .card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:28px;transition:border-color .2s,transform .2s var(--ease)}
 .card:hover{border-color:var(--line-hot);transform:translateY(-2px)}
@@ -217,9 +250,11 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 .final p{margin:18px auto 32px;max-width:46ch;font-size:18px}
 .final .cta-row{justify-content:center}
 
-#privacy{display:none;min-height:70vh}
+#privacy,#terms{display:none;min-height:70vh}
 body.priv main>section{display:none}
-body.priv main>#privacy{display:block}
+body.priv.pv main>#privacy,body.priv.tv main>#terms{display:block}
+.legal h3{font:700 20px/1.3 var(--display);color:#fff;margin-top:32px}
+.legal ul{margin-top:12px;padding-left:20px}.legal li{margin-top:6px;font-size:17px}
 body.priv .mbar{display:none!important}
 .legal{max-width:720px}
 .legal p{margin-top:18px;font-size:17px}
@@ -287,7 +322,10 @@ h2{background:linear-gradient(180deg,#fff 30%,rgba(255,255,255,.72));-webkit-bac
   footer{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
 }
 @media (max-width:639px){
-  .phone{transform:scale(.88);margin:-36px 0}
+  .phone{width:min(100%,360px);height:540px;border-radius:32px;box-shadow:0 30px 70px -30px rgba(91,63,224,.55)}
+  .phone .sbar{display:none}
+  .ph-top{padding-top:18px}
+  .stage{top:104px}
   .cta-row .btn{width:100%}
   .logo{font-size:22px}
 }
@@ -295,6 +333,51 @@ h2{background:linear-gradient(180deg,#fff 30%,rgba(255,255,255,.72));-webkit-bac
   *,*::before,*::after{animation:none!important;transition:none!important}
   .rv{opacity:1;transform:none}
 }
+.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.tcard{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:18px;margin:0}
+.tcard .stars{display:flex;gap:3px}.tcard .stars svg{width:16px;height:16px;fill:#C4B5FD}
+.tcard blockquote{margin:0;font-size:16.5px;line-height:1.6;color:var(--fg)}
+.tcard .res{display:inline-flex;align-self:flex-start;font:600 12.5px var(--sans);color:#34D399;background:rgba(52,211,153,.1);border:1px solid rgba(52,211,153,.25);border-radius:999px;padding:5px 11px}
+.tcard .who2{display:flex;align-items:center;gap:12px;margin-top:auto;padding-top:16px;border-top:1px solid var(--line)}
+.tcard .tav{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#7C3AED,#C4B5FD);display:grid;place-items:center;font:700 16px var(--display);color:#fff;flex:none;overflow:hidden}
+.tcard .tav img{width:100%;height:100%;object-fit:cover}
+.tcard .nm{font-weight:600;color:var(--fg);font-size:15px}.tcard .biz{font-size:13.5px;color:var(--label)}
+@media(max-width:900px){.tgrid{grid-template-columns:1fr}}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);z-index:100;max-width:min(92vw,460px);padding:14px 18px;border-radius:12px;background:#1B1640;border:1px solid var(--line-hot);color:#fff;font:500 15px/1.4 var(--sans);box-shadow:0 12px 40px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+/* ---- council round: proof motion, no looping decoration ---- */
+.trades{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;max-width:460px}
+.trades .tl{width:100%;text-align:center;font-size:13px;color:var(--label)}
+.trades button{font:600 13px/1 var(--sans);color:var(--body);background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:999px;padding:9px 13px;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.trades button:hover{border-color:rgba(196,181,253,.5);color:#fff}
+.trades button[aria-pressed=true]{background:var(--violet-strong);border-color:var(--violet-strong);color:#fff}
+.fcard .ts{display:inline-block;margin-top:14px;font:600 12px/1 ui-monospace,"SF Mono",Menlo,monospace;color:var(--lavender);background:rgba(139,92,246,.14);border:1px solid var(--line);border-radius:999px;padding:5px 9px}
+.fcard .ts+h4{margin-top:10px}
+.js .flow.seq .fcard{opacity:.35;transition:opacity .5s var(--ease),border-color .5s,box-shadow .5s,transform .5s var(--ease)}
+.js .flow.seq .fcard.lit{opacity:1;border-color:var(--violet);box-shadow:0 18px 50px -24px rgba(139,92,246,.8);transform:translateY(-3px)}
+.js .flow.seq .fcard.lit .ic{transform:scale(1.08)}
+.fchev svg{animation:none!important;opacity:.3;transition:opacity .4s}
+.fchev.lit svg{opacity:1}
+.nocatch{margin-top:28px;font-size:17px;color:#fff;font-weight:600}
+.faq .moreq{display:block;margin:22px auto 0;font:600 15px/1 var(--sans);color:var(--lavender);background:none;border:1px solid var(--line);border-radius:999px;padding:12px 18px;cursor:pointer}
+.faq .moreq:hover{border-color:rgba(196,181,253,.5);color:#fff}
+.btn.two{flex-direction:column;gap:3px;min-height:62px;line-height:1.1}
+.btn.two small{font:500 13px/1 var(--sans);opacity:.85;letter-spacing:0}
+.price.hot{animation-duration:14s}
+.card::after,.fcard::after,.calc::after{display:none}
+@media (max-width:767px){.js .rv{filter:none!important;transition-duration:.45s!important;transition-delay:0s!important}}
+.cmodal{margin:auto;width:min(92vw,440px);padding:32px 28px 28px;border-radius:24px;background:#120F2E;border:1px solid rgba(139,92,246,.55);color:#fff;box-shadow:0 40px 120px -30px rgba(91,63,224,.7)}
+.cmodal::backdrop{background:rgba(5,5,15,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.cmodal[open]{animation:cmin .35s var(--ease)}
+@keyframes cmin{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+.cmodal h2{font-size:34px;margin:0}
+.cm-sub{margin:8px 0 22px;color:var(--label)}
+.cm-x{position:absolute;top:18px;right:18px;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:none;color:#fff;font-size:16px;cursor:pointer}
+.cm-x:hover{border-color:rgba(196,181,253,.5)}
+.cm-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 20px;margin-top:12px;border:1px solid var(--line);border-radius:14px;font-weight:600;font-size:17px;transition:border-color .2s,background .2s}
+.cm-row:hover{border-color:rgba(139,92,246,.6);background:rgba(139,92,246,.08)}
+.cm-row em{font-style:normal;font-weight:500;font-size:15px;color:var(--lavender);text-align:right}
+@media (max-width:420px){.cm-row{flex-direction:column;align-items:flex-start;gap:4px}.cm-row em{text-align:left}}
 </style>
 </head>
 <body>
@@ -313,7 +396,7 @@ h2{background:linear-gradient(180deg,#fff 30%,rgba(255,255,255,.72));-webkit-bac
     <nav class="nav-links" aria-label="Primary">
       <a class="txt" href="#how">How it works</a>
       <a class="txt" href="#pricing">Pricing</a>
-      <a class="btn btn-primary btn-sm js-demo" data-track="demo_call" href="#">Call the demo line</a>
+      <a class="btn btn-primary btn-sm js-demo" data-track="demo_call" href="#">Try it live</a>
     </nav>
   </div>
 </header>
@@ -323,36 +406,50 @@ h2{background:linear-gradient(180deg,#fff 30%,rgba(255,255,255,.72));-webkit-bac
     <canvas id="waves" aria-hidden="true"></canvas>
     <div class="wrap">
       <div>
-        <span class="pill rv" style="--i:0"><i></i><span id="pilltxt">FOR GTA PLUMBERS &amp; HVAC</span></span>
+        <span class="pill rv" style="--i:0"><i></i><span id="pilltxt">FOR GTA TRADES &amp; SERVICE BUSINESSES</span></span>
         <p class="hello" id="hello"></p>
         <h1 id="h1"><span class="line"><span>Every missed call answered.</span></span><span class="line lav"><span>The job texted to you.</span></span></h1>
-        <p class="sub rv" style="--i:3">You're under a sink. The phone rings. Chasr picks up, gets the job details, and texts them to you within about 30 seconds of the call ending, before they call the next guy.</p>
+        <p class="sub rv" style="--i:3"><strong style="color:#fff">Voicemail loses the job.</strong> You're on a job and your phone rings. Miss it, and Chasr answers, gets the details, and texts them to you about 30 seconds after they hang up. <strong style="color:#fff">Keep your number. Try it free for 21 days.</strong></p>
         <div class="cta-row rv" style="--i:4">
-          <a class="btn btn-primary js-demo" data-track="demo_call" href="#">Call our demo line <span class="arr" aria-hidden="true">→</span></a>
+          <a class="btn btn-primary js-demo" data-track="demo_call" href="#">Call our AI receptionist <span class="arr" aria-hidden="true">→</span></a>
           <a class="btn btn-ghost js-sms" data-track="text_us" href="#"><svg aria-hidden="true"><use href="#msg"/></svg>Text now</a>
         </div>
-        <p class="note rv" style="--i:5">Demo line: <span class="ph js-num">[DEMO NUMBER]</span>. Call it like a customer with a leak. It'll take your details, just like it would for your shop.</p>
+        <p class="note rv" style="--i:5">Live line: <span class="ph js-num">[DEMO NUMBER]</span>. Call it like a real customer would. It'll take your details, just like it would for your shop.</p>
         <a class="tlink rv js-book" style="--i:6" data-track="book_call" href="#">Prefer to book a time? Pick a slot →</a>
       </div>
 
       <div class="phone-col rv" style="--i:3">
-        <div class="phone" id="phone" role="img" aria-label="Animated example: a missed call is answered by the AI, and a job text arrives about 28 seconds after the caller hangs up">
-          <div class="sbar"><span>9:41</span><span class="dots"><b></b><b></b><b></b></span></div>
-          <div class="timer" id="timer" title="Time from the call to the text (sped up)">+0:00</div>
-          <div class="screen" id="screen">
-            <div class="callcard">
-              <div class="av"><span class="ring"></span><svg viewBox="0 0 24 24" fill="none" stroke="#C4B5FD" stroke-width="2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></div>
-              <div><div class="cc-name" id="ccname">Unknown · Mississauga</div><div class="cc-state" id="ccstate">Incoming call…</div></div>
+        <div class="phone" id="phone" role="img" aria-label="Example in three steps: you miss a call, Chasr's AI receptionist answers and takes the details, and the job is texted to you about 30 seconds after the caller hangs up">
+          <div class="ph-top" aria-hidden="true">
+            <div class="sbar"><span>9:41</span><span class="dots"><b></b><b></b><b></b></span></div>
+            <div class="steps"><i></i><i></i><i></i></div>
+            <div class="stepchip"><b id="stepn">1</b><span id="stept">You miss a call</span></div>
+          </div>
+          <div class="stage" aria-hidden="true">
+            <div class="layer" data-l="1">
+              <div class="lk-time">9:41</div>
+              <div class="lk-date">Tuesday</div>
+              <div class="notif shake"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#F87171" stroke-width="2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></div><div><strong>Missed call</strong><small id="misswho">Unknown · Mississauga</small></div></div>
+              <p class="onjob">You're on a job. <em>Normally, they call the next guy.</em></p>
             </div>
-            <div class="typing"><span class="td"><b></b><b></b><b></b></span><span id="typtxt">Chasr is answering…</span></div>
-            <div class="bubble">
-              <strong>🔧 New job — HOT</strong>
-              Burst pipe, basement flooding<br>Sarah M. · (647) 555-0182<br>Postal: L5B · Wants someone today
-              <span class="cb">Tap to call back</span>
+            <div class="layer" data-l="2">
+              <div class="oncall"><span class="dot"></span><span class="lbl">AI receptionist · on the call</span><span class="vbars"><b></b><b></b><b></b><b></b><b></b></span></div>
+              <div class="chat">
+                <div class="msg ai"><span class="wh">AI</span><span id="greet">Thanks for calling Northline Plumbing. What's going on?</span></div>
+                <div class="msg cl"><span class="wh">Caller</span><span id="callq">Pipe burst. Basement's flooding.</span></div>
+                <div class="msg ai"><span class="wh">AI</span>Got it. I'll text the owner now. What's your postal code?</div>
+              </div>
             </div>
-            <div class="from">Chasr · just now</div>
+            <div class="layer" data-l="3">
+              <div class="stack" id="stack">
+                <div class="ghost g1"></div><div class="ghost g2"></div>
+                <div class="jobtext"><div class="hd"><span>Chasr</span><span>now</span></div><strong id="jhead">New job: HOT</strong><span id="jprob">Burst pipe, basement flooding</span><br><span id="jwho">Sarah M. · (647) 555-0182</span><br><span id="jwhen">L5B · Wants someone today</span><span class="cb">Tap to call back</span></div>
+              </div>
+              <div class="ph-after" id="after"><span class="t30">Texted to you 30 sec after the call ended</span><span class="ph-amt" id="jval">≈ $600</span><span class="saved">job you didn't lose</span><span class="est" id="jest">Example value of an emergency plumbing call</span></div>
+            </div>
           </div>
         </div>
+        <button class="hlisten" id="hlisten" type="button" hidden>▶ Hear a real call</button>
         <p class="phone-label">Example text. Names and numbers are made up.</p>
       </div>
     </div>
@@ -362,18 +459,18 @@ h2{background:linear-gradient(180deg,#fff 30%,rgba(255,255,255,.72));-webkit-bac
   <section id="how" aria-labelledby="how-h">
     <div class="wrap">
       <span class="eyebrow rv">How it works</span>
-      <h2 id="how-h" class="rv" style="--i:1">Hear it for yourself. Takes 60 seconds.</h2>
+      <h2 id="how-h" class="rv" style="--i:1">Try it yourself.</h2>
       <div class="how-grid" id="howgrid">
         <div class="card try rv" style="--i:2">
-          <div class="head"><h3>Call the demo line</h3></div>
-          <p>Call <span class="ph js-num">[DEMO NUMBER]</span> and talk to it like a customer with a leak. It answers the way it would for your shop: gets the name, the problem, the area and how urgent it is.</p>
-          <a class="btn btn-primary js-demo" data-track="demo_call" href="#">Call the demo line <span class="arr" aria-hidden="true">→</span></a>
+          <div class="head"><h3>Call our AI receptionist</h3></div>
+          <p>Call <span class="ph js-num">[DEMO NUMBER]</span> and talk to it like a real customer would. It answers the way it would for your shop: gets the name, the problem, the area and how urgent it is.</p>
+          <a class="btn btn-primary js-demo" data-track="demo_call" href="#">Try it live <span class="arr" aria-hidden="true">→</span></a>
         </div>
         <div class="card listen rv" style="--i:3" id="listen" hidden>
           <div class="head"><h3>Can't call right now? Listen to one.</h3></div>
-          <p style="margin-top:14px">A 40-second recording of a real call to our demo line.</p>
+          <p style="margin-top:14px">A 40-second recording of a real call to our live line.</p>
           <audio controls preload="none" id="aud"></audio>
-          <img id="shot" alt="The job text the demo call produced" hidden>
+          <img id="shot" alt="The job text that call produced" hidden>
         </div>
       </div>
 
@@ -390,16 +487,25 @@ h2{background:linear-gradient(180deg,#fff 30%,rgba(255,255,255,.72));-webkit-bac
     </div>
   </section>
 
+  <section id="proof" aria-labelledby="proof-h" hidden>
+    <div class="wrap">
+      <span class="eyebrow">From our clients</span>
+      <h2 id="proof-h">What owners say.</h2>
+      <div class="tgrid" id="tgrid"></div>
+    </div>
+  </section>
+
   <section id="pilot" aria-labelledby="pilot-h" style="background:var(--night-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
     <div class="wrap">
-      <span class="eyebrow rv">The pilot</span>
-      <h2 id="pilot-h" class="rv" style="--i:1">21 days. Free. We do the setup.</h2>
+      <span class="eyebrow rv">Free trial</span>
+      <h2 id="pilot-h" class="rv" style="--i:1">21 days free. We set it up. You just watch the texts come in.</h2>
       <div class="grid3">
         <div class="card rv" style="--i:2"><span class="num">1</span><h3>We set it up in your name.</h3><p>We build your receptionist with your services, your service area and your emergency rules. You keep your number. Setup takes about 48 hours.</p></div>
-        <div class="card rv" style="--i:3"><span class="num">2</span><h3>It catches every missed call.</h3><p>For 21 days, every call you miss gets answered, logged and texted to you. Gas-smell calls are told to leave and call 911 and Enbridge first.</p></div>
-        <div class="card rv" style="--i:4"><span class="num">3</span><h3>We show you what it caught.</h3><p>At the end, you get a one-page report: calls caught, after-hours calls, and jobs you would have lost. Then you decide.</p><div class="mrep" aria-label="Example report"><span>Example</span><b>14</b> calls caught<br><b>6</b> after hours<br><b>3</b> flagged HOT</div></div>
+        <div class="card rv" style="--i:3"><span class="num">2</span><h3>It catches every missed call.</h3><p>For 21 days, every call you miss gets answered, logged and texted to you. Anyone reporting a gas smell or fire is told to call 911 and their utility first.</p></div>
+        <div class="card rv" style="--i:4"><span class="num">3</span><h3>We show you what it caught.</h3><p>At the end, you get a one-page report: calls caught, how many came after hours, and which ones were flagged HOT. Then you decide.</p><div class="mrep" aria-label="Example report"><span>Example</span><b>14</b> calls caught<br><b>6</b> after hours<br><b>3</b> flagged HOT</div></div>
       </div>
-      <div class="after rv"><a class="btn btn-primary js-book" data-track="book_call" href="#">Start my free pilot <span class="arr" aria-hidden="true">→</span></a></div>
+      <p class="nocatch rv">Don't like it? Text us and it's off. You owe nothing.</p>
+      <div class="after rv"><a class="btn btn-primary js-book" data-track="book_call" href="#">Start my free trial <span class="arr" aria-hidden="true">→</span></a></div>
     </div>
   </section>
 
@@ -410,7 +516,7 @@ h2{background:linear-gradient(180deg,#fff 30%,rgba(255,255,255,.72));-webkit-bac
       <div class="calc rv" style="--i:2">
         <div>
           <label class="field"><span class="field-top">Missed calls per week <output id="o1">3</output></span><input type="range" id="r1" min="0" max="40" step="1" value="3"><small>Count only new customers, not suppliers or family.</small></label>
-          <label class="field"><span class="field-top">Average job value <output id="o2">$350</output></span><input type="range" id="r2" min="100" max="3000" step="50" value="350"><small>Typical plumbing service call. HVAC jobs often run higher.</small></label>
+          <label class="field"><span class="field-top">Average job value <output id="o2">$350</output></span><input type="range" id="r2" min="100" max="3000" step="50" value="350"><small>Starts at the example job for your trade. Drag it to match yours.</small></label>
           <label class="field" style="margin-bottom:0"><span class="field-top">How many would have booked <output id="o3">30%</output></span><input type="range" id="r3" min="10" max="80" step="5" value="30"></label>
         </div>
         <div class="result">
@@ -439,13 +545,13 @@ h2{background:linear-gradient(180deg,#fff 30%,rgba(255,255,255,.72));-webkit-bac
           <span class="tag">FIRST 5 CLIENTS</span>
           <div class="amt"><span class="big">$199</span><span>/ month CAD</span></div>
           <ul>
-            <li><svg><use href="#tick"/></svg>Locked in for 12 months</li>
-            <li><svg><use href="#tick"/></svg>$0 setup</li>
+            <li><svg><use href="#tick"/></svg>Price locked in for 12 months</li>
+            <li><svg><use href="#tick"/></svg>21-day free trial first</li>
+            <li><svg><use href="#tick"/></svg>$0 setup, we do it for you</li>
             <li><svg><use href="#tick"/></svg>No contract, cancel anytime</li>
             <li><svg><use href="#tick"/></svg>100 AI-answered calls a month included, then $1 per call</li>
-            <li><svg><use href="#tick"/></svg>Monthly report</li>
-            <li><svg><use href="#tick"/></svg>Local support from people in the GTA</li>
-            <li><svg><use href="#tick"/></svg>21-day free pilot first</li>
+            <li><svg><use href="#tick"/></svg>Monthly report of every call caught</li>
+            <li><svg><use href="#tick"/></svg>Local support from the GTA team who set it up</li>
           </ul>
           <a class="btn btn-primary js-book" id="claim" data-track="founding_claim" href="#">Claim a founding spot <span class="arr" aria-hidden="true">→</span></a>
         </div>
@@ -453,15 +559,17 @@ h2{background:linear-gradient(180deg,#fff 30%,rgba(255,255,255,.72));-webkit-bac
           <span class="tag">STANDARD</span>
           <div class="amt"><span class="big">$249</span><span>/ month CAD</span></div>
           <ul>
-            <li><svg><use href="#tick"/></svg>21-day free pilot first</li>
+            <li><svg><use href="#tick"/></svg>21-day free trial first</li>
+            <li><svg><use href="#tick"/></svg>$0 setup, we do it for you</li>
+            <li><svg><use href="#tick"/></svg>No contract, cancel anytime</li>
             <li><svg><use href="#tick"/></svg>100 AI-answered calls a month included, then $1 per call</li>
-            <li><svg><use href="#tick"/></svg>Monthly report</li>
-            <li><svg><use href="#tick"/></svg>Local support from people in the GTA</li>
+            <li><svg><use href="#tick"/></svg>Monthly report of every call caught</li>
+            <li><svg><use href="#tick"/></svg>Local support from the GTA team who set it up</li>
           </ul>
           <a class="btn btn-ghost js-book" data-track="book_call" href="#">Book a free 15-min call</a>
         </div>
       </div>
-      <p class="pnote rv">No card needed for the pilot. We text you before you ever go past 100 calls in a month.</p>
+      <p class="pnote rv">No card needed for the free trial. We text you before you ever go past 100 calls in a month.</p>
     </div>
   </section>
 
@@ -469,27 +577,29 @@ h2{background:linear-gradient(180deg,#fff 30%,rgba(255,255,255,.72));-webkit-bac
     <div class="wrap">
       <div style="text-align:center"><span class="eyebrow rv">Questions</span><h2 id="faq-h" class="rv" style="--i:1">Straight answers.</h2></div>
       <div class="faq rv" style="--i:2">
-        <details name="faq"><summary>Do I need a new phone number?<span class="pl" aria-hidden="true">+</span></summary><p>No. You keep your number and your phone still rings first. If you don't pick up after a few rings, your carrier forwards the call to Chasr instead of voicemail. It's a standard setting on Rogers, Bell and Telus, and we set it up with you.</p></details>
-        <details name="faq"><summary>Do I have to set anything up?<span class="pl" aria-hidden="true">+</span></summary><p>About 10 minutes on the phone with us. We tell you your services and area, then walk you through turning on call forwarding with your carrier. We do the rest.</p></details>
-        <details name="faq"><summary>Does it book the job for me?<span class="pl" aria-hidden="true">+</span></summary><p>No. It takes the message, gets the details and flags how urgent it is. You call back and book it yourself, so nothing gets scheduled without you.</p></details>
-        <details name="faq"><summary>Will my family or suppliers get the AI?<span class="pl" aria-hidden="true">+</span></summary><p>Only if you don't pick up. We can add numbers you never want answered, and those calls go straight to your voicemail like before.</p></details>
-        <details name="faq"><summary>Do spam calls count toward my 100?<span class="pl" aria-hidden="true">+</span></summary><p>Robocalls and hang-ups under 10 seconds don't count. Only real conversations do.</p></details>
-        <details name="faq"><summary>Does it sound like a robot?<span class="pl" aria-hidden="true">+</span></summary><p>Call the demo line and judge for yourself. It also tells callers it's an assistant, because that's the honest thing to do.</p></details>
-        <details name="faq"><summary>What about emergencies?<span class="pl" aria-hidden="true">+</span></summary><p>You set the rules. Burst pipes and no-heat calls get flagged as HOT. Anyone who smells gas is told to leave and call 911 and Enbridge.</p></details>
+        <details name="faq"><summary>Do I need a new phone number?<span class="pl" aria-hidden="true">+</span></summary><p>No. You keep your number and your phone still rings first. If you don't pick up after a few rings, your carrier forwards the call to Chasr instead of voicemail. It's a standard setting on most cell plans from major carriers, and we set it up with you. On a VoIP line or with a dispatcher the setup is a bit different, so we check it on our first call.</p></details>
+        <details name="faq"><summary>Does it sound like a robot?<span class="pl" aria-hidden="true">+</span></summary><p>Call our live line and judge for yourself. It also tells callers it's an assistant, because that's the honest thing to do.</p></details>
+        <details name="faq"><summary>What about emergencies?<span class="pl" aria-hidden="true">+</span></summary><p>You set the rules. Urgent calls, like a burst pipe, no heat or a lockout, get flagged as HOT and texted to you right away. Anyone reporting a gas smell or fire is told to call 911 and their utility. Chasr takes messages; it is not an emergency service and does not dispatch anyone, so you still decide who to call back and when.</p></details>
         <details name="faq"><summary>What happens after the 21 days?<span class="pl" aria-hidden="true">+</span></summary><p>You get a report of everything it caught. If it's worth it, you continue at your rate. If not, we switch it off. No charge.</p></details>
-        <details name="faq"><summary>Can I cancel?<span class="pl" aria-hidden="true">+</span></summary><p>Yes. Founding clients have no contract. Text us and it's done.</p></details>
-        <details name="faq"><summary>What if Chasr ever shuts down?<span class="pl" aria-hidden="true">+</span></summary><p>Your number is always yours. Turning off call forwarding takes one call to your carrier, and we'd walk you through it with plenty of notice. Missed calls would simply go back to your voicemail.</p></details>
-        <details name="faq"><summary>Who's behind this?<span class="pl" aria-hidden="true">+</span></summary><p>Rakul and Abi, two engineering students at Toronto Metropolitan University. You'll deal with us directly, and we answer our own phones. Text us anytime at (647) 528-4744.</p></details>
+        <details name="faq"><summary>Can I cancel?<span class="pl" aria-hidden="true">+</span></summary><p>Yes, anytime, with no contract. Text us and it's done. Your number never changes: we switch off the forwarding with you in a couple of minutes and send you your job records before deleting them.</p></details>
+        <details name="faq"><summary>Are calls recorded?<span class="pl" aria-hidden="true">+</span></summary><p>Yes. The assistant tells every caller at the start that it is an AI assistant and that the call is recorded. The recording is used only to write your job summary and is deleted after 90 days. We never sell your customers' info. See our <a href="#privacy" style="color:var(--lavender)">privacy policy</a>.</p></details>
+        <details name="faq"><summary>Who's behind this?<span class="pl" aria-hidden="true">+</span></summary><p>Rakul and Abi, two founders based in Toronto. You deal with us directly, not a call centre, and we answer our own phones. Text us anytime at (647) 528-4744.</p></details>
+        <details name="faq" class="xq" hidden><summary>Do I have to set anything up?<span class="pl" aria-hidden="true">+</span></summary><p>About 10 minutes on the phone with us. We tell you your services and area, then walk you through turning on call forwarding with your carrier. We do the rest.</p></details>
+        <details name="faq" class="xq" hidden><summary>Does it book the job for me?<span class="pl" aria-hidden="true">+</span></summary><p>No. It takes the message, gets the details and flags how urgent it is. You call back and book it yourself, so nothing gets scheduled without you.</p></details>
+        <details name="faq" class="xq" hidden><summary>Will my family or suppliers get the AI?<span class="pl" aria-hidden="true">+</span></summary><p>Only if you don't pick up. We can add numbers you never want answered, and those calls go straight to your voicemail like before.</p></details>
+        <details name="faq" class="xq" hidden><summary>Do spam calls count toward my 100?<span class="pl" aria-hidden="true">+</span></summary><p>Robocalls and hang-ups under 10 seconds don't count. Only real conversations do.</p></details>
+        <details name="faq" class="xq" hidden><summary>What if Chasr ever shuts down?<span class="pl" aria-hidden="true">+</span></summary><p>Your number is always yours. Turning off call forwarding takes one call to your carrier, and we'd walk you through it with plenty of notice. Missed calls would simply go back to your voicemail.</p></details>
+        <button type="button" class="moreq" id="moreq">Show 5 more questions</button>
       </div>
     </div>
   </section>
 
   <section class="final" aria-labelledby="final-h">
     <div class="wrap">
-      <h2 id="final-h" class="rv">Stop losing jobs to voicemail.</h2>
-      <p class="rv" style="--i:1">Try the demo line now, or text us and we'll set up your free pilot.</p>
+      <h2 id="final-h" class="rv">Your next missed call is someone else's job.</h2>
+      <p class="rv" style="--i:1">Try it live now, or text us and we'll set up your free trial.</p>
       <div class="cta-row rv" style="--i:2">
-        <a class="btn btn-primary js-demo" data-track="demo_call" href="#">Call the demo line <span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn btn-primary js-demo" data-track="demo_call" href="#">Call our AI receptionist <span class="arr" aria-hidden="true">→</span></a>
         <a class="btn btn-ghost js-sms" data-track="text_us" href="#"><svg aria-hidden="true"><use href="#msg"/></svg>Text now</a>
       </div>
       <a class="tlink rv js-book" style="--i:3" data-track="book_call" href="#">or book a 15-min call</a>
@@ -503,9 +613,34 @@ h2{background:linear-gradient(180deg,#fff 30%,rgba(255,255,255,.72));-webkit-bac
       <span class="eyebrow">Legal</span>
       <h2 id="priv-h">Privacy</h2>
       <p>Chasr answers missed calls for the businesses that hire us. When we answer, the AI tells the caller it's an assistant and that the call is recorded. We collect only what's needed to pass the job on: the caller's name, phone number, the problem they describe, their postal code or area, and the call recording.</p>
-      <p>That information goes only to the business the caller was trying to reach. We don't sell it, share it or use it for marketing. Recordings and job details are stored with our service providers (Retell AI for the call, Twilio for phone and text, Airtable for job records, and Make to connect them) and kept for <span class="ph">[X]</span> days, then deleted.</p>
+      <p>That information goes only to the business the caller was trying to reach. We don't sell it, share it or use it for marketing. Recordings and job details are stored with our service providers (Retell AI for the call, Twilio for phone and text, Airtable for job records, and Make to connect them). Call recordings and transcripts are deleted after 90 days. Job records are kept while the business is a client and deleted within 30 days after it cancels, or sooner on request. Billing records are kept for 6 years, as Canadian tax law requires. Some of these providers store data in the United States.</p>
       <p>To see, correct or delete anything we hold about you, email <a class="js-mail" id="privmail" href="#" style="color:var(--lavender)">us</a>. We follow Canada's privacy law (PIPEDA).</p>
-      <p class="upd">Last updated November 28, 2026.</p>
+      <p class="upd">Last updated November 30, 2026.</p>
+    </div>
+  </section>
+  <section id="terms" aria-labelledby="terms-h">
+    <div class="wrap legal">
+      <a class="back js-home" href="#top">← Back to Chasr</a>
+      <span class="eyebrow">Legal</span>
+      <h2 id="terms-h">Terms of Service</h2>
+      <p>These terms are between Chasr ("we") and the business using the service ("you").</p>
+      <h3>What Chasr does</h3>
+      <p>Chasr answers calls forwarded to it, takes a message using an AI assistant, and texts you a summary. It is a message-taking service. <b>It is not an emergency service, does not dispatch anyone, and does not give safety, trade or gas advice</b> beyond telling callers to contact 911 or their utility when they report a possible emergency.</p>
+      <h3>Your responsibilities</h3>
+      <ul><li>Decide whether and when to call customers back. Summaries are written by AI and can be incomplete or wrong, so check details with the customer.</li>
+      <li>Have the right to forward your business line to us and to contact the callers we pass to you.</li>
+      <li>Follow Canada's anti-spam law (CASL) and other laws when you contact customers.</li></ul>
+      <h3>Free trial, billing and cancelling</h3>
+      <p>The 21-day trial is free. After it, the service continues only if you choose to continue, at the monthly price we agreed in writing, plus $1 per AI-answered call over the included amount. Prices are in CAD plus applicable tax. You can cancel anytime by text or email; service stops at the end of the paid month.</p>
+      <h3>Service availability</h3>
+      <p>We work to keep Chasr running 24/7, but it relies on phone carriers and other providers and may sometimes fail or be delayed. We will tell you about known outages as soon as we can.</p>
+      <h3>Limitation of liability</h3>
+      <p>To the extent the law allows, Chasr is not responsible for lost jobs, lost profits, property damage or other indirect losses, including from a missed, delayed or inaccurate message. Our total liability is limited to the fees you paid in the 3 months before the claim.</p>
+      <h3>Your data</h3>
+      <p>Your job records belong to you. On request we export them to you, and we delete them as described in our <a href="#privacy" style="color:var(--lavender)">privacy policy</a>.</p>
+      <h3>Governing law</h3>
+      <p>These terms are governed by the laws of Ontario and Canada.</p>
+      <p class="upd">Last updated November 30, 2026.</p>
     </div>
   </section>
 </main>
@@ -514,7 +649,7 @@ h2{background:linear-gradient(180deg,#fff 30%,rgba(255,255,255,.72));-webkit-bac
   <div class="wrap">
     <div class="row">
       <a href="#top" class="logo js-home" aria-label="Chasr home"><svg width="36" height="24" aria-hidden="true"><use href="#chevA"/></svg>chasr</a>
-      <div class="links"><a href="#privacy">Privacy</a><a class="js-mail" href="#">Contact</a></div>
+      <div class="links"><a href="#privacy">Privacy</a><a href="#terms">Terms</a><a class="js-contact" href="#contact">Contact</a></div>
       <span class="copy">© 2026 Chasr · Toronto, ON</span>
     </div>
     <p class="disc">Calls handled by Chasr may be answered by an AI assistant and recorded to create a job summary. Text messages go only to the business owner. Estimates on this page are examples, not guarantees.</p>
@@ -522,9 +657,20 @@ h2{background:linear-gradient(180deg,#fff 30%,rgba(255,255,255,.72));-webkit-bac
 </footer>
 
 <div class="mbar" id="mbar">
-  <a class="btn btn-primary js-demo" data-track="demo_call" href="#">Call demo</a>
+  <a class="btn btn-primary js-demo" data-track="demo_call" href="#">Try it live</a>
   <a class="btn btn-ghost js-sms" data-track="text_us" href="#"><svg aria-hidden="true"><use href="#msg"/></svg>Text now</a>
 </div>
+
+<dialog class="cmodal" id="cmodal" aria-labelledby="cm-h">
+  <button type="button" class="cm-x" id="cmx" aria-label="Close">✕</button>
+  <h2 id="cm-h">Contact Chasr</h2>
+  <p class="cm-sub">Pick whatever's easiest.</p>
+  <a class="cm-row js-sms" data-track="text_us" href="#"><span>Text us</span><em id="cm-text"></em></a>
+  <a class="cm-row js-mail" href="#"><span>Email us</span><em id="cm-mail"></em></a>
+  <a class="cm-row js-book" data-track="book_call" href="#"><span>Book a 15-min call</span><em>Pick a time →</em></a>
+  <a class="cm-row js-demo" data-track="demo_call" href="#"><span>Call our AI receptionist</span><em id="cm-live"></em></a>
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
 /* ---- Fill these in, then everything links up ---- */
@@ -539,6 +685,9 @@ const PHOTO_RAKUL    = "";   // image URL
 const PHOTO_ABI      = "";   // image URL
 const DEMO_AUDIO_URL = "";   // 40-second recording of a demo call
 const DEMO_TEXT_IMG  = "";   // screenshot of the text it sent
+/* Real client quotes only. The section stays hidden while this list is empty.
+   { quote:"...", name:"Mike R.", business:"Business name, City", result:"9 calls caught in 21 days", photo:"" } */
+const TESTIMONIALS   = [];
 
 {
   const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
@@ -550,12 +699,15 @@ const DEMO_TEXT_IMG  = "";   // screenshot of the text it sent
   $$('.js-demo').forEach(a => { a.href = DEMO_NUMBER ? 'tel:' + DEMO_NUMBER : '#how'; });
   $$('.js-book').forEach(a => { a.href = CALENDLY_URL || '#pricing'; if (CALENDLY_URL) { a.target = '_blank'; a.rel = 'noopener'; } });
   const bizRaw = (new URLSearchParams(location.search).get('b') || '').replace(/[<>"]/g, '').trim().slice(0, 40);
-  const smsBody = encodeURIComponent(bizRaw ? 'PILOT - ' + bizRaw : 'PILOT');
-  $$('.js-sms').forEach(a => { a.href = TEXT_NUMBER ? 'sms:' + TEXT_NUMBER + '?&body=' + smsBody : '#how'; });
+  const setSms = trade => {
+    const body = "Hi, I'm interested in the Chasr free trial." + (bizRaw ? ' Business: ' + bizRaw + '.' : '') + (trade ? ' Trade: ' + trade + '.' : ' My trade: ___') + ' Area: ___';
+    $$('.js-sms').forEach(a => { a.href = TEXT_NUMBER ? 'sms:' + TEXT_NUMBER + '?&body=' + encodeURIComponent(body) : '#how'; });
+  };
+  setSms('');
   $$('.js-mail').forEach(a => { a.href = CONTACT_EMAIL ? 'mailto:' + CONTACT_EMAIL : '#faq'; });
   if (CONTACT_EMAIL) $('#privmail').textContent = CONTACT_EMAIL;
   if (DEMO_DISPLAY && matchMedia('(hover:hover) and (pointer:fine)').matches) {
-    $$('.cta-row .js-demo').forEach(a => { a.firstChild.textContent = 'Demo line: ' + DEMO_DISPLAY + ' '; });
+    $$('.cta-row .js-demo').forEach(a => { a.firstChild.textContent = 'Try it live: ' + DEMO_DISPLAY + ' '; });
   }
   if (DEMO_DISPLAY) $$('.js-num').forEach(s => { s.textContent = DEMO_DISPLAY; s.classList.remove('ph'); });
 
@@ -578,13 +730,20 @@ const DEMO_TEXT_IMG  = "";   // screenshot of the text it sent
     if (DEMO_TEXT_IMG) { const s = $('#shot'); s.src = DEMO_TEXT_IMG; s.hidden = false; }
   } else { $('#howgrid').classList.add('solo'); }
 
+  // testimonials (hidden until real quotes are added)
+  if (TESTIMONIALS.length) {
+    const star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 6.9 7.5.7-5.7 5 1.7 7.4L12 18l-6.5 4 1.7-7.4-5.7-5 7.5-.7z"/></svg>';
+    const esc = t => String(t || '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+    $('#tgrid').innerHTML = TESTIMONIALS.map(t => '<figure class="tcard"><div class="stars" aria-label="5 out of 5">' + star.repeat(5) + '</div><blockquote>“' + esc(t.quote) + '”</blockquote>' + (t.result ? '<span class="res">' + esc(t.result) + '</span>' : '') + '<figcaption class="who2"><div class="tav">' + (t.photo ? '<img src="' + esc(t.photo) + '" alt="">' : esc((t.name || '?')[0])) + '</div><div><div class="nm">' + esc(t.name) + '</div><div class="biz">' + esc(t.business) + '</div></div></figcaption></figure>').join('');
+    $('#proof').hidden = false;
+  }
+
   // personalisation
   const b = clean(params.get('b')), n = clean(params.get('n')), area = clean(params.get('a'));
   if (b) {
     $('#pilltxt').textContent = 'BUILT FOR ' + b.toUpperCase();
-    const h = $('#hello'); h.textContent = 'Hey ' + (n ? n + ', ' : '') + "here's the demo Rakul mentioned."; h.classList.add('on');
+    const h = $('#hello'); h.textContent = 'Hey ' + (n ? n + ', ' : '') + "here's the AI receptionist Rakul mentioned."; h.classList.add('on');
   }
-  if (area) $('#ccname').textContent = 'Unknown · ' + area;
 
   // founding spots
   const taken = Math.max(0, Math.min(5, FOUNDING_TAKEN));
@@ -594,18 +753,46 @@ const DEMO_TEXT_IMG  = "";   // screenshot of the text it sent
   if (taken >= 5) { st.textContent = 'All founding spots are taken.'; $('#claim').setAttribute('aria-disabled', 'true'); }
   else { st.innerHTML = '<b>' + (5 - taken) + ' of 5</b> still open'; }
 
+  // computers can't call or text: copy the number/email instead and say so
+  const desktop = matchMedia('(hover:hover) and (pointer:fine)').matches;
+  const toast = msg => { const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove('on'), 4200); };
+  const copy = txt => { try { navigator.clipboard.writeText(txt); return true; } catch (e) { const ta = document.createElement('textarea'); ta.value = txt; document.body.append(ta); ta.select(); const ok = document.execCommand('copy'); ta.remove(); return ok; } };
+  if (!desktop) {
+    $$('.cta-row .js-demo').forEach(a => { if (DEMO_DISPLAY) { a.classList.add('two'); a.innerHTML = '<span>Call our AI receptionist</span><small>' + DEMO_DISPLAY + '</small>'; } });
+  }
+  if (desktop) {
+    document.addEventListener('click', e => {
+      const a = e.target.closest('a[href^="sms:"],a[href^="tel:"],a[href^="mailto:"]'); if (!a) return;
+      const h = a.getAttribute('href');
+      if (h.startsWith('mailto:')) { const em = h.slice(7).split('?')[0]; copy(em); toast('Email copied: ' + em + '. If no email app opened, paste it into Gmail or Outlook.'); return; }
+      e.preventDefault();
+      if (h.startsWith('sms:')) { copy(TEXT_DISPLAY || TEXT_NUMBER); toast('Number copied: ' + (TEXT_DISPLAY || TEXT_NUMBER) + '. Text us from your phone.'); }
+      else { copy(DEMO_DISPLAY || DEMO_NUMBER); toast('Live line copied: ' + (DEMO_DISPLAY || DEMO_NUMBER) + '. Call it from your phone.'); }
+    });
+  }
+
   // tracking
   $$('[data-track]').forEach(a => a.addEventListener('click', () => {
     if (window.plausible) window.plausible(a.dataset.track, {props: {src: params.get('src') || 'direct'}});
   }));
 
+  const reduce0 = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
   // privacy view
   const route = () => {
-    const p = location.hash === '#privacy';
-    document.body.classList.toggle('priv', p);
+    const pv = location.hash === '#privacy', tv = location.hash === '#terms', p = pv || tv;
+    document.body.classList.toggle('priv', p); document.body.classList.toggle('pv', pv); document.body.classList.toggle('tv', tv);
     if (p) scrollTo(0, 0);
   };
   addEventListener('hashchange', route); route();
+  const cm = $('#cmodal');
+  $('#cm-text').textContent = TEXT_DISPLAY || TEXT_NUMBER; $('#cm-mail').textContent = CONTACT_EMAIL; $('#cm-live').textContent = DEMO_DISPLAY;
+  $$('.js-contact').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault();
+    if (cm && cm.showModal) cm.showModal(); else $('#contact').scrollIntoView({block: 'center'});
+  }));
+  $('#cmx').addEventListener('click', () => cm.close());
+  cm.addEventListener('click', e => { const r = cm.getBoundingClientRect(); if (e.target === cm && (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom)) cm.close(); });
+  $$('.cm-row').forEach(r => r.addEventListener('click', () => setTimeout(() => cm.close(), 50)));
   $$('.js-home').forEach(a => a.addEventListener('click', e => {
     if (document.body.classList.contains('priv')) { e.preventDefault(); history.pushState('', '', location.pathname + location.search); route(); scrollTo(0, 0); }
   }));
@@ -629,10 +816,6 @@ const DEMO_TEXT_IMG  = "";   // screenshot of the text it sent
 
   // eyebrow chevrons
   $$('.eyebrow').forEach(e => e.insertAdjacentHTML('afterbegin', '<svg viewBox="0 0 36 24" aria-hidden="true"><use href="#chevA"/></svg>'));
-  // cursor spotlight
-  $$('.card,.fcard,.calc').forEach(el => el.addEventListener('pointermove', ev => {
-    const r = el.getBoundingClientRect(); el.style.setProperty('--mx', (ev.clientX - r.left) + 'px'); el.style.setProperty('--my', (ev.clientY - r.top) + 'px');
-  }));
   // hero signal waves
   const cv = $('#waves'), cx = cv.getContext('2d');
   let cw = 0, chh = 0, dpr = 1, running = true, t0 = performance.now();
@@ -671,7 +854,7 @@ const DEMO_TEXT_IMG  = "";   // screenshot of the text it sent
   const loopW = now => { if (!running) return; if (now - lastW > 33) { drawWaves(now); lastW = now; } requestAnimationFrame(loopW); };
   let prevW = 0; const onRs = () => { if (cv.clientWidth !== prevW || !chh) { prevW = cv.clientWidth; sizeCv(); } };
   sizeCv(); prevW = cw; addEventListener('resize', onRs);
-  if (reduce) { drawWaves(t0 + 4000); }
+  if (reduce || innerWidth < 768) { running = false; if (innerWidth >= 768) drawWaves(t0 + 4000); }
   else {
     new IntersectionObserver(es => { const v = es[0].isIntersecting; if (v && !running) { running = true; requestAnimationFrame(loopW); } else if (!v) running = false; }).observe(hero);
     requestAnimationFrame(loopW);
@@ -697,24 +880,81 @@ const DEMO_TEXT_IMG  = "";   // screenshot of the text it sent
   }
   [r1, r2, r3].forEach(r => r.addEventListener('input', calc)); calc();
 
-  // phone loop (9s)
-  const ph = $('#phone'), scr = $('#screen'), cs = $('#ccstate'), tm = $('#timer'), ty = $('#typtxt');
-  if (reduce) { ph.className = 'phone missed answering texted'; cs.textContent = 'Missed call'; ty.textContent = 'Call ended · job logged'; tm.textContent = '+0:28'; }
+  // phone loop: 3 steps, ~14.5s (slow on purpose)
+  const ph = $('#phone'), layers = $$('#phone .layer'), bars = $$('#phone .steps i'), msgs = $$('#phone .msg');
+  const stepn = $('#stepn'), stept = $('#stept'), stack = $('#stack'), after = $('#after');
+  const LABELS = ['You miss a call', 'Your AI receptionist answers', 'The job is texted to you'];
+  const TRADES = {
+    plumbing:   {shop:'Northline Plumbing', area:'Mississauga', q:"Pipe burst. Basement's flooding.", hot:true, prob:'Burst pipe, basement flooding', who:'Sarah M. · (647) 555-0182', when:'L5B · Wants someone today', val:600, est:'Example value of an emergency plumbing call', name:'Plumbing'},
+    hvac:       {shop:'Northline Heating & Cooling', area:'Brampton', q:'Furnace quit. No heat and we have kids.', hot:true, prob:'No heat, furnace down, kids at home', who:'Daniel K. · (905) 555-0147', when:'L6Y · Wants someone today', val:650, est:'Example value of a no-heat furnace call', name:'HVAC'},
+    electrical: {shop:'Northline Electric', area:'Vaughan', q:'Breaker keeps tripping. Half the house is out.', hot:true, prob:'Breaker tripping, half the house out', who:'Priya S. · (416) 555-0193', when:'L4J · Wants someone today', val:500, est:'Example value of an electrical service call', name:'Electrical'},
+    roofing:    {shop:'Northline Roofing', area:'Etobicoke', q:'Roof is leaking into the bedroom after the storm.', hot:true, prob:'Roof leak into bedroom after storm', who:'Mark T. · (416) 555-0126', when:'M9W · Wants a quote this week', val:1200, est:'Example value of a roof leak repair', name:'Roofing'},
+    other:      {shop:'Northline Home Services', area:'Oakville', q:'Hi, I need a quote for a job this week.', hot:false, prob:'New quote request', who:'Lisa R. · (905) 555-0168', when:'L6M · Wants a call back today', val:400, est:'Example value of a typical service job', name:'Other'}
+  };
+  const fmt$ = v => '$' + v.toLocaleString('en-CA');
+  const setTrade = (k, restart) => {
+    const t = TRADES[k] || TRADES.plumbing;
+    $('#greet').textContent = 'Thanks for calling ' + (b || t.shop) + ". What's going on?";
+    $('#misswho').textContent = 'Unknown · ' + (area || t.area);
+    $('#callq').textContent = t.q; $('#jhead').textContent = t.hot ? 'New job: HOT' : 'New job';
+    $('#jprob').textContent = t.prob; $('#jwho').textContent = t.who; $('#jwhen').textContent = t.when;
+    $('#jval').textContent = '≈ ' + fmt$(t.val); $('#jest').textContent = t.est;
+    $$('.trades button').forEach(x => x.setAttribute('aria-pressed', x.dataset.t === k ? 'true' : 'false'));
+    const r2 = $('#r2'); if (r2) { r2.value = t.val; r2.dispatchEvent(new Event('input')); }
+    setSms(k === 'other' ? '' : t.name);
+    if (restart && window.__phoneCycle) window.__phoneCycle();
+  };
+  $$('.trades button').forEach(x => x.addEventListener('click', () => setTrade(x.dataset.t, true)));
+  const show = n => {
+    layers.forEach(l => l.classList.toggle('on', +l.dataset.l === n));
+    bars.forEach((b, i) => b.classList.toggle('on', i < n));
+    stepn.textContent = n; stept.textContent = LABELS[n - 1];
+  };
+  if (DEMO_AUDIO_URL) { const hl = $('#hlisten'); hl.hidden = false; hl.addEventListener('click', () => { const a = $('#aud'); if (a) { a.src = a.src || DEMO_AUDIO_URL; a.play(); } }); }
+  if (reduce) { show(3); stack.classList.add('more'); after.classList.add('on'); }
   else {
-    let start, timers = [];
+    let timers = [];
+    const at = (ms, fn) => timers.push(setTimeout(fn, ms));
     const cycle = () => {
-      timers.forEach(clearTimeout); timers = []; scr.classList.remove('fade');
-      ph.className = 'phone ringing'; cs.textContent = 'Incoming call…'; ty.textContent = 'Chasr is answering…'; tm.textContent = '+0:00'; start = performance.now() + 2000;
-      timers.push(setTimeout(() => { ph.className = 'phone missed'; cs.textContent = 'Missed call'; }, 1200));
-      timers.push(setTimeout(() => { ph.classList.add('answering'); }, 2000));
-      timers.push(setTimeout(() => { ph.classList.add('texted'); ty.textContent = 'Call ended · job logged'; }, 4500));
-      timers.push(setTimeout(() => scr.classList.add('fade'), 8400));
-      timers.push(setTimeout(cycle, 9000));
+      timers.forEach(clearTimeout); timers = [];
+      msgs.forEach(m => m.classList.remove('on')); stack.classList.remove('more'); after.classList.remove('on');
+      show(1);
+      at(2800, () => show(2));
+      at(3300, () => msgs[0].classList.add('on'));
+      at(4800, () => msgs[1].classList.add('on'));
+      at(6300, () => msgs[2].classList.add('on'));
+      at(8200, () => show(3));
+      at(9300, () => after.classList.add('on'));
+      at(9900, () => stack.classList.add('more'));
+      at(14500, cycle);
     };
-    let phoneVis = true; new IntersectionObserver(es => { phoneVis = es[0].isIntersecting; }).observe(ph);
-    const tick = () => { if (start && phoneVis) { const el = performance.now() - start; const s = el < 0 ? 0 : Math.min(28, Math.floor(el / 2500 * 28)); tm.textContent = '+0:' + String(s).padStart(2, '0'); } requestAnimationFrame(tick); };
-    tick(); cycle();
+    window.__phoneCycle = cycle;
+    let started = false;
+    new IntersectionObserver(es => { if (es[0].isIntersecting && !started) { started = true; cycle(); } }).observe(ph);
   }
+  setTrade(TRADES[params.get('t')] ? params.get('t') : 'plumbing', false);
+
+  // how it works: light the 4 steps once, in order
+  const flow = $('.flow');
+  if (flow && !reduce && 'IntersectionObserver' in window) {
+    flow.classList.add('seq');
+    const fc = $$('.flow .fcard'), ch = $$('.flow .fchev');
+    const fio = new IntersectionObserver(es => { if (!es[0].isIntersecting) return; fio.disconnect();
+      fc.forEach((c, i) => setTimeout(() => { c.classList.add('lit'); if (ch[i]) setTimeout(() => ch[i].classList.add('lit'), 300); }, 250 + i * 700));
+    }, {threshold: .45});
+    fio.observe(flow);
+  }
+  // trial report: count up once
+  const rep = $$('.mrep b');
+  if (rep.length && !reduce && 'IntersectionObserver' in window) {
+    const goal = rep.map(x => +x.textContent); rep.forEach(x => x.textContent = '0');
+    const rio = new IntersectionObserver(es => { if (!es[0].isIntersecting) return; rio.disconnect();
+      const t0 = performance.now(); const st = t => { const k = Math.min(1, (t - t0) / 1200), e = 1 - Math.pow(1 - k, 3); rep.forEach((x, i) => x.textContent = Math.round(goal[i] * e)); if (k < 1) requestAnimationFrame(st); }; requestAnimationFrame(st);
+    }, {threshold: .6});
+    rio.observe($('.mrep'));
+  }
+  // FAQ: show more
+  const mq = $('#moreq'); if (mq) mq.addEventListener('click', () => { $$('.faq .xq').forEach(d => d.hidden = false); mq.remove(); });
 }
 </script>
 </body>
