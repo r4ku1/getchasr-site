@@ -366,6 +366,18 @@ h2{background:linear-gradient(180deg,#fff 30%,rgba(255,255,255,.72));-webkit-bac
 .price.hot{animation-duration:14s}
 .card::after,.fcard::after,.calc::after{display:none}
 @media (max-width:767px){.js .rv{filter:none!important;transition-duration:.45s!important;transition-delay:0s!important}}
+.cmodal{margin:auto;width:min(92vw,440px);padding:32px 28px 28px;border-radius:24px;background:#120F2E;border:1px solid rgba(139,92,246,.55);color:#fff;box-shadow:0 40px 120px -30px rgba(91,63,224,.7)}
+.cmodal::backdrop{background:rgba(5,5,15,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.cmodal[open]{animation:cmin .35s var(--ease)}
+@keyframes cmin{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+.cmodal h2{font-size:34px;margin:0}
+.cm-sub{margin:8px 0 22px;color:var(--label)}
+.cm-x{position:absolute;top:18px;right:18px;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:none;color:#fff;font-size:16px;cursor:pointer}
+.cm-x:hover{border-color:rgba(196,181,253,.5)}
+.cm-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 20px;margin-top:12px;border:1px solid var(--line);border-radius:14px;font-weight:600;font-size:17px;transition:border-color .2s,background .2s}
+.cm-row:hover{border-color:rgba(139,92,246,.6);background:rgba(139,92,246,.08)}
+.cm-row em{font-style:normal;font-weight:500;font-size:15px;color:var(--lavender);text-align:right}
+@media (max-width:420px){.cm-row{flex-direction:column;align-items:flex-start;gap:4px}.cm-row em{text-align:left}}
 </style>
 </head>
 <body>
@@ -384,7 +396,7 @@ h2{background:linear-gradient(180deg,#fff 30%,rgba(255,255,255,.72));-webkit-bac
     <nav class="nav-links" aria-label="Primary">
       <a class="txt" href="#how">How it works</a>
       <a class="txt" href="#pricing">Pricing</a>
-      <a class="btn btn-primary btn-sm js-demo" data-track="demo_call" href="#">Call the demo line</a>
+      <a class="btn btn-primary btn-sm js-demo" data-track="demo_call" href="#">Try it live</a>
     </nav>
   </div>
 </header>
@@ -399,10 +411,10 @@ h2{background:linear-gradient(180deg,#fff 30%,rgba(255,255,255,.72));-webkit-bac
         <h1 id="h1"><span class="line"><span>Every missed call answered.</span></span><span class="line lav"><span>The job texted to you.</span></span></h1>
         <p class="sub rv" style="--i:3"><strong style="color:#fff">Voicemail loses the job.</strong> You're on a job and your phone rings. Miss it, and Chasr answers, gets the details, and texts them to you about 30 seconds after they hang up. <strong style="color:#fff">Keep your number. Try it free for 21 days.</strong></p>
         <div class="cta-row rv" style="--i:4">
-          <a class="btn btn-primary js-demo" data-track="demo_call" href="#">Call our demo line <span class="arr" aria-hidden="true">→</span></a>
+          <a class="btn btn-primary js-demo" data-track="demo_call" href="#">Call our AI receptionist <span class="arr" aria-hidden="true">→</span></a>
           <a class="btn btn-ghost js-sms" data-track="text_us" href="#"><svg aria-hidden="true"><use href="#msg"/></svg>Text now</a>
         </div>
-        <p class="note rv" style="--i:5">Demo line: <span class="ph js-num">[DEMO NUMBER]</span>. Call it like a real customer would. It'll take your details, just like it would for your shop.</p>
+        <p class="note rv" style="--i:5">Live line: <span class="ph js-num">[DEMO NUMBER]</span>. Call it like a real customer would. It'll take your details, just like it would for your shop.</p>
         <a class="tlink rv js-book" style="--i:6" data-track="book_call" href="#">Prefer to book a time? Pick a slot →</a>
       </div>
 
@@ -450,15 +462,15 @@ h2{background:linear-gradient(180deg,#fff 30%,rgba(255,255,255,.72));-webkit-bac
       <h2 id="how-h" class="rv" style="--i:1">Try it yourself.</h2>
       <div class="how-grid" id="howgrid">
         <div class="card try rv" style="--i:2">
-          <div class="head"><h3>Call the demo line</h3></div>
+          <div class="head"><h3>Call our AI receptionist</h3></div>
           <p>Call <span class="ph js-num">[DEMO NUMBER]</span> and talk to it like a real customer would. It answers the way it would for your shop: gets the name, the problem, the area and how urgent it is.</p>
-          <a class="btn btn-primary js-demo" data-track="demo_call" href="#">Call the demo line <span class="arr" aria-hidden="true">→</span></a>
+          <a class="btn btn-primary js-demo" data-track="demo_call" href="#">Try it live <span class="arr" aria-hidden="true">→</span></a>
         </div>
         <div class="card listen rv" style="--i:3" id="listen" hidden>
           <div class="head"><h3>Can't call right now? Listen to one.</h3></div>
-          <p style="margin-top:14px">A 40-second recording of a real call to our demo line.</p>
+          <p style="margin-top:14px">A 40-second recording of a real call to our live line.</p>
           <audio controls preload="none" id="aud"></audio>
-          <img id="shot" alt="The job text the demo call produced" hidden>
+          <img id="shot" alt="The job text that call produced" hidden>
         </div>
       </div>
 
@@ -566,7 +578,7 @@ h2{background:linear-gradient(180deg,#fff 30%,rgba(255,255,255,.72));-webkit-bac
       <div style="text-align:center"><span class="eyebrow rv">Questions</span><h2 id="faq-h" class="rv" style="--i:1">Straight answers.</h2></div>
       <div class="faq rv" style="--i:2">
         <details name="faq"><summary>Do I need a new phone number?<span class="pl" aria-hidden="true">+</span></summary><p>No. You keep your number and your phone still rings first. If you don't pick up after a few rings, your carrier forwards the call to Chasr instead of voicemail. It's a standard setting on most cell plans from major carriers, and we set it up with you. On a VoIP line or with a dispatcher the setup is a bit different, so we check it on our first call.</p></details>
-        <details name="faq"><summary>Does it sound like a robot?<span class="pl" aria-hidden="true">+</span></summary><p>Call the demo line and judge for yourself. It also tells callers it's an assistant, because that's the honest thing to do.</p></details>
+        <details name="faq"><summary>Does it sound like a robot?<span class="pl" aria-hidden="true">+</span></summary><p>Call our live line and judge for yourself. It also tells callers it's an assistant, because that's the honest thing to do.</p></details>
         <details name="faq"><summary>What about emergencies?<span class="pl" aria-hidden="true">+</span></summary><p>You set the rules. Urgent calls, like a burst pipe, no heat or a lockout, get flagged as HOT and texted to you right away. Anyone reporting a gas smell or fire is told to call 911 and their utility. Chasr takes messages; it is not an emergency service and does not dispatch anyone, so you still decide who to call back and when.</p></details>
         <details name="faq"><summary>What happens after the 21 days?<span class="pl" aria-hidden="true">+</span></summary><p>You get a report of everything it caught. If it's worth it, you continue at your rate. If not, we switch it off. No charge.</p></details>
         <details name="faq"><summary>Can I cancel?<span class="pl" aria-hidden="true">+</span></summary><p>Yes, anytime, with no contract. Text us and it's done. Your number never changes: we switch off the forwarding with you in a couple of minutes and send you your job records before deleting them.</p></details>
@@ -585,9 +597,9 @@ h2{background:linear-gradient(180deg,#fff 30%,rgba(255,255,255,.72));-webkit-bac
   <section class="final" aria-labelledby="final-h">
     <div class="wrap">
       <h2 id="final-h" class="rv">Your next missed call is someone else's job.</h2>
-      <p class="rv" style="--i:1">Try the demo line now, or text us and we'll set up your free trial.</p>
+      <p class="rv" style="--i:1">Try it live now, or text us and we'll set up your free trial.</p>
       <div class="cta-row rv" style="--i:2">
-        <a class="btn btn-primary js-demo" data-track="demo_call" href="#">Call the demo line <span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn btn-primary js-demo" data-track="demo_call" href="#">Call our AI receptionist <span class="arr" aria-hidden="true">→</span></a>
         <a class="btn btn-ghost js-sms" data-track="text_us" href="#"><svg aria-hidden="true"><use href="#msg"/></svg>Text now</a>
       </div>
       <a class="tlink rv js-book" style="--i:3" data-track="book_call" href="#">or book a 15-min call</a>
@@ -645,10 +657,19 @@ h2{background:linear-gradient(180deg,#fff 30%,rgba(255,255,255,.72));-webkit-bac
 </footer>
 
 <div class="mbar" id="mbar">
-  <a class="btn btn-primary js-demo" data-track="demo_call" href="#">Call demo</a>
+  <a class="btn btn-primary js-demo" data-track="demo_call" href="#">Try it live</a>
   <a class="btn btn-ghost js-sms" data-track="text_us" href="#"><svg aria-hidden="true"><use href="#msg"/></svg>Text now</a>
 </div>
 
+<dialog class="cmodal" id="cmodal" aria-labelledby="cm-h">
+  <button type="button" class="cm-x" id="cmx" aria-label="Close">✕</button>
+  <h2 id="cm-h">Contact Chasr</h2>
+  <p class="cm-sub">Pick whatever's easiest.</p>
+  <a class="cm-row js-sms" data-track="text_us" href="#"><span>Text us</span><em id="cm-text"></em></a>
+  <a class="cm-row js-mail" href="#"><span>Email us</span><em id="cm-mail"></em></a>
+  <a class="cm-row js-book" data-track="book_call" href="#"><span>Book a 15-min call</span><em>Pick a time →</em></a>
+  <a class="cm-row js-demo" data-track="demo_call" href="#"><span>Call our AI receptionist</span><em id="cm-live"></em></a>
+</dialog>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
@@ -686,7 +707,7 @@ const TESTIMONIALS   = [];
   $$('.js-mail').forEach(a => { a.href = CONTACT_EMAIL ? 'mailto:' + CONTACT_EMAIL : '#faq'; });
   if (CONTACT_EMAIL) $('#privmail').textContent = CONTACT_EMAIL;
   if (DEMO_DISPLAY && matchMedia('(hover:hover) and (pointer:fine)').matches) {
-    $$('.cta-row .js-demo').forEach(a => { a.firstChild.textContent = 'Demo line: ' + DEMO_DISPLAY + ' '; });
+    $$('.cta-row .js-demo').forEach(a => { a.firstChild.textContent = 'Try it live: ' + DEMO_DISPLAY + ' '; });
   }
   if (DEMO_DISPLAY) $$('.js-num').forEach(s => { s.textContent = DEMO_DISPLAY; s.classList.remove('ph'); });
 
@@ -721,7 +742,7 @@ const TESTIMONIALS   = [];
   const b = clean(params.get('b')), n = clean(params.get('n')), area = clean(params.get('a'));
   if (b) {
     $('#pilltxt').textContent = 'BUILT FOR ' + b.toUpperCase();
-    const h = $('#hello'); h.textContent = 'Hey ' + (n ? n + ', ' : '') + "here's the demo Rakul mentioned."; h.classList.add('on');
+    const h = $('#hello'); h.textContent = 'Hey ' + (n ? n + ', ' : '') + "here's the AI receptionist Rakul mentioned."; h.classList.add('on');
   }
 
   // founding spots
@@ -737,7 +758,7 @@ const TESTIMONIALS   = [];
   const toast = msg => { const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove('on'), 4200); };
   const copy = txt => { try { navigator.clipboard.writeText(txt); return true; } catch (e) { const ta = document.createElement('textarea'); ta.value = txt; document.body.append(ta); ta.select(); const ok = document.execCommand('copy'); ta.remove(); return ok; } };
   if (!desktop) {
-    $$('.cta-row .js-demo').forEach(a => { if (DEMO_DISPLAY) { a.classList.add('two'); a.innerHTML = '<span>Call the demo line</span><small>' + DEMO_DISPLAY + '</small>'; } });
+    $$('.cta-row .js-demo').forEach(a => { if (DEMO_DISPLAY) { a.classList.add('two'); a.innerHTML = '<span>Call our AI receptionist</span><small>' + DEMO_DISPLAY + '</small>'; } });
   }
   if (desktop) {
     document.addEventListener('click', e => {
@@ -746,7 +767,7 @@ const TESTIMONIALS   = [];
       if (h.startsWith('mailto:')) { const em = h.slice(7).split('?')[0]; copy(em); toast('Email copied: ' + em + '. If no email app opened, paste it into Gmail or Outlook.'); return; }
       e.preventDefault();
       if (h.startsWith('sms:')) { copy(TEXT_DISPLAY || TEXT_NUMBER); toast('Number copied: ' + (TEXT_DISPLAY || TEXT_NUMBER) + '. Text us from your phone.'); }
-      else { copy(DEMO_DISPLAY || DEMO_NUMBER); toast('Demo number copied: ' + (DEMO_DISPLAY || DEMO_NUMBER) + '. Call it from your phone.'); }
+      else { copy(DEMO_DISPLAY || DEMO_NUMBER); toast('Live line copied: ' + (DEMO_DISPLAY || DEMO_NUMBER) + '. Call it from your phone.'); }
     });
   }
 
@@ -763,11 +784,15 @@ const TESTIMONIALS   = [];
     if (p) scrollTo(0, 0);
   };
   addEventListener('hashchange', route); route();
+  const cm = $('#cmodal');
+  $('#cm-text').textContent = TEXT_DISPLAY || TEXT_NUMBER; $('#cm-mail').textContent = CONTACT_EMAIL; $('#cm-live').textContent = DEMO_DISPLAY;
   $$('.js-contact').forEach(a => a.addEventListener('click', e => {
     e.preventDefault();
-    if (document.body.classList.contains('priv')) { history.pushState('', '', location.pathname + location.search); route(); }
-    $('#contact').scrollIntoView({behavior: reduce0() ? 'auto' : 'smooth', block: 'center'});
+    if (cm && cm.showModal) cm.showModal(); else $('#contact').scrollIntoView({block: 'center'});
   }));
+  $('#cmx').addEventListener('click', () => cm.close());
+  cm.addEventListener('click', e => { const r = cm.getBoundingClientRect(); if (e.target === cm && (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom)) cm.close(); });
+  $$('.cm-row').forEach(r => r.addEventListener('click', () => setTimeout(() => cm.close(), 50)));
   $$('.js-home').forEach(a => a.addEventListener('click', e => {
     if (document.body.classList.contains('priv')) { e.preventDefault(); history.pushState('', '', location.pathname + location.search); route(); scrollTo(0, 0); }
   }));
