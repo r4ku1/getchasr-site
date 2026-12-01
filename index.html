@@ -378,6 +378,11 @@ h2{background:linear-gradient(180deg,#fff 30%,rgba(255,255,255,.72));-webkit-bac
 .cm-row:hover{border-color:rgba(139,92,246,.6);background:rgba(139,92,246,.08)}
 .cm-row em{font-style:normal;font-weight:500;font-size:15px;color:var(--lavender);text-align:right}
 @media (max-width:420px){.cm-row{flex-direction:column;align-items:flex-start;gap:4px}.cm-row em{text-align:left}}
+.watch{padding-top:clamp(56px,7vw,96px)}
+.vsl{margin-top:32px;border-radius:24px;overflow:hidden;border:1px solid var(--line-hot);box-shadow:0 40px 100px -40px rgba(139,92,246,.6);background:#000;aspect-ratio:16/9}
+.vsl video{display:block;width:100%;height:100%;object-fit:cover;background:#05050F}
+.vsl-cta{display:flex;flex-direction:column;align-items:center;gap:6px;margin-top:28px;text-align:center}
+.vsl-cta .note{margin-top:4px}
 </style>
 </head>
 <body>
@@ -454,6 +459,22 @@ h2{background:linear-gradient(180deg,#fff 30%,rgba(255,255,255,.72));-webkit-bac
       </div>
     </div>
     <a class="scrollcue" href="#how" aria-label="Scroll to how it works">SCROLL<i></i></a>
+  </section>
+
+  <section id="watch" class="watch" aria-labelledby="watch-h">
+    <div class="wrap">
+      <span class="eyebrow rv">See it work</span>
+      <h2 id="watch-h" class="rv" style="--i:1">Watch a missed call get answered.</h2>
+      <div class="vsl rv" style="--i:2">
+        <video id="vsl" controls playsinline preload="none" poster="video/chasr-vsl-poster.jpg" aria-label="Chasr in 67 seconds: a missed call is answered by the assistant and the job is texted to the owner">
+          <source src="video/chasr-vsl.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="vsl-cta rv" style="--i:3">
+        <a class="btn btn-primary js-demo" data-track="demo_call_vsl" href="#">Call it yourself <span class="arr" aria-hidden="true">→</span></a>
+        <p class="note">Live line: <span class="js-num">(236) 204-3929</span>. Pretend you're a customer.</p>
+      </div>
+    </div>
   </section>
 
   <section id="how" aria-labelledby="how-h">
